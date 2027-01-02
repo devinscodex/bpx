@@ -1,6 +1,6 @@
 # Blood beside C, Rust, assembly, Python and the browser
 
-bpx and BloodClock are a working program written in [Blood](https://github.com/anomalyco/blood).
+bpx and [BloodClock](https://github.com/devinscodex/bloodclock) are a working program written in [Blood](https://github.com/anomalyco/blood).
 This page records how it measures up. Every number here comes from a script in
 `bench/lines/`; rerun them rather than trust the table.
 

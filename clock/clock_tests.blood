@@ -1,8 +1,0 @@
-namespace clock
-
-test "ini values skip comments and read hexadecimal" {
-    let ini = "; HourColor=1\nHourColor = 0x0000FF ;blue green red\n"
-    assert((ini_number(ini, "HourColor") ?? 0u64) == 255u64)
-    assert(ini_number(ini, "MinuteColor") is .None)
-}
-
